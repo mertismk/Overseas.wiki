@@ -31,3 +31,5 @@
 ![](https://i.ibb.co/pd6gGNf/Hs-Q78-SStbqk.jpg)
 
 ## [Стратегия тестирования.](https://docs.google.com/spreadsheets/d/11JiD5ssJqsc8GJLkHnFE_n1WASct45_-mEkZPZgLmi8/edit?usp=sharing)
+
+## [Спецификация требований.](https://disk.yandex.ru/i/zKZaB7GfV0jhmQ)
